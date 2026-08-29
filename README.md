@@ -111,4 +111,5 @@
 |**107**|[Typefully](https://typefully.com/)|Write better content Grow on social media faster|
 |**108**|[Manychat](https://manychat.com/)|Unleash the power of chat marketing Drive more sales and conversions on Instagram, WhatsApp, and Messenger using automation.|
 |**109**|[flowstep](https://flowstep.ai/)|Iterate faster Design better. Turn your thoughts into beautifully crafted designs.|
+|**110**|[Agent QA](https://github.com/vostride/agent-qa)|Natural-language regression testing for web, Android, and iOS.|
 ||||
